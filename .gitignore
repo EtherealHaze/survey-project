@@ -1,0 +1,31 @@
+# Java
+*.class
+# Built jars (keep lib/ jars)
+*.jar
+!lib/*.jar
+*.war
+*.ear
+target/
+build/
+out/
+.classpath
+.project
+.settings/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.mdb
+*.accdb
+
+# Logs
+*.log
